@@ -9,6 +9,15 @@ In dieser Übung wird Global Moran's I zunächst manuell berechnet und anschlie�
 - **Google Colab:** Auf den Button oben klicken und die Zellen der Reihe nach ausführen. Fehlende Python-Pakete und Daten werden automatisch bereitgestellt.
 - **Lokal:** Das Repository herunterladen oder klonen, Jupyter im Repository bzw. im Ordner `Uebung9` starten und `Autokorrelation1_Student.ipynb` öffnen.
 
-Das Notebook erkennt beide lokalen Startverzeichnisse. Sind die Dateien unter `Uebung9/brexit` nicht vorhanden, lädt es `brexit_vote.csv` und `local_authority_districts.geojson` direkt aus diesem Kurs-Repository nach `/content/data/brexit` (Colab) beziehungsweise `data/brexit` (lokal). Dadurch verwenden lokale Ausführung und Colab exakt dieselben Daten. Bereits vorhandene Dateien werden nicht überschrieben.
+## Daten
+
+Benötigt werden die Abstimmungsergebnisse `brexit_vote.csv` und die Verwaltungsgrenzen `local_authority_districts.geojson`. Beide Dateien liegen im Ordner [`brexit`](brexit/).
+
+Das Notebook erkennt, ob es aus dem Repository-Hauptordner oder direkt aus `Uebung9` gestartet wurde. Es prüft **jede Datendatei einzeln** und lädt nur fehlende Dateien direkt aus dem Kurs-Repository herunter:
+
+- lokal in den vorhandenen Ordner `Uebung9/brexit` bzw. `brexit`, andernfalls nach `data/brexit`;
+- in Google Colab nach `/content/data/brexit`.
+
+Bereits vorhandene Dateien werden nicht überschrieben. Ein manueller Upload in Colab ist nicht erforderlich. Falls der automatische Download nicht möglich ist, können die Dateien auch direkt heruntergeladen werden: [`brexit_vote.csv`](brexit/brexit_vote.csv) und [`local_authority_districts.geojson`](brexit/local_authority_districts.geojson).
 
 Für den erstmaligen Paket- und Datendownload sowie für die Hintergrundkarten ist eine Internetverbindung erforderlich.
