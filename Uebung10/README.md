@@ -7,7 +7,7 @@ In dieser Übung werden Local Moran's I, LISA-Cluster sowie lokale Getis-Ord-Sta
 ## Start
 
 - **Google Colab:** Auf den Button oben klicken und die Zellen der Reihe nach ausführen. Fehlende Python-Pakete und Daten werden automatisch bereitgestellt.
-- **Lokal:** Das Repository herunterladen oder klonen, Jupyter im Repository beziehungsweise im Ordner `Uebung10` starten und `Autokorrelation2_Student.ipynb` öffnen.
+- **Lokal:** Das Repository herunterladen oder klonen, Jupyter im Repository beziehungsweise im Ordner `Uebung10` starten und `Autokorrelation2_Student.ipynb` öffnen. Die erste Codezelle installiert fehlende Pakete mit `pip` in der Python-Umgebung des Notebook-Kernels. Dafür sind Internetzugang, `pip` und Schreibrechte für diese Umgebung erforderlich.
 
 ## Daten
 
